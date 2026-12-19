@@ -1,0 +1,815 @@
+{
+  "@@locale": "en",
+  "appName": "tinh",
+  "@appName": {
+    "description": "App name. Do not translate."
+  },
+  "ok": "OK",
+  "@ok": {},
+  "cancel": "Cancel",
+  "@cancel": {},
+  "close": "Close",
+  "@close": {},
+  "back": "Back",
+  "@back": {},
+  "save": "Save",
+  "@save": {},
+  "done": "Done",
+  "@done": {},
+  "next": "Next",
+  "@next": {},
+  "skip": "Skip",
+  "@skip": {},
+  "continueLabel": "Continue",
+  "@continueLabel": {},
+  "confirm": "Confirm",
+  "@confirm": {},
+  "yes": "Yes",
+  "@yes": {},
+  "no": "No",
+  "@no": {},
+  "edit": "Edit",
+  "@edit": {},
+  "change": "Change",
+  "@change": {},
+  "remove": "Remove",
+  "@remove": {},
+  "delete": "Delete",
+  "@delete": {},
+  "search": "Search",
+  "@search": {},
+  "apply": "Apply",
+  "@apply": {},
+  "applied": "Applied",
+  "@applied": {},
+  "seeAll": "See all",
+  "@seeAll": {},
+  "tryAgain": "Try again",
+  "@tryAgain": {},
+  "loading": "Loading…",
+  "@loading": {},
+  "free": "Free",
+  "@free": {},
+  "minutes": "{count} mins",
+  "@minutes": {
+    "description": "Short duration, e.g. '25 mins'",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "itemsCount": "{count, plural, =1{1 item} other{{count} items}}",
+  "@itemsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "errorGenericTitle": "Something went wrong",
+  "@errorGenericTitle": {},
+  "errorGenericMessage": "Please try again in a moment.",
+  "@errorGenericMessage": {},
+  "errorNoInternet": "No internet connection",
+  "@errorNoInternet": {},
+  "errorCheckConnection": "Please check your internet connection and try again.",
+  "@errorCheckConnection": {},
+  "errorServer": "Our server is not available at the moment. Please try again later.",
+  "@errorServer": {},
+  "errorSessionExpired": "Your session has expired. Please log in again.",
+  "@errorSessionExpired": {},
+  "offlineBanner": "You are offline. Some information may not be up to date.",
+  "@offlineBanner": {},
+  "validationRequired": "This field is required.",
+  "@validationRequired": {},
+  "validationEmail": "Please enter a valid email address.",
+  "@validationEmail": {},
+  "validationPhone": "Please enter a valid phone number.",
+  "@validationPhone": {},
+  "validationPasswordLength": "Password must be at least {min} characters.",
+  "@validationPasswordLength": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      }
+    }
+  },
+  "validationPasswordMatch": "Passwords do not match.",
+  "@validationPasswordMatch": {},
+  "validationOtp": "Please enter the {length}-digit code.",
+  "@validationOtp": {
+    "placeholders": {
+      "length": {
+        "type": "int"
+      }
+    }
+  },
+  "navHome": "Home",
+  "@navHome": {},
+  "navAssistant": "tinh AI",
+  "@navAssistant": {
+    "description": "Bottom nav tab for the AI assistant"
+  },
+  "navSaved": "Saved",
+  "@navSaved": {},
+  "navProfile": "Profile",
+  "@navProfile": {},
+  "welcomeTitle": "Welcome",
+  "@welcomeTitle": {},
+  "welcomeHeadlineLine1": "Everything you love,",
+  "@welcomeHeadlineLine1": {
+    "description": "Headline line 1 (black)"
+  },
+  "welcomeHeadlineLine2": "delivered fast.",
+  "@welcomeHeadlineLine2": {
+    "description": "Headline line 2 (green)"
+  },
+  "welcomeBody": "Gadgets, fashion and home goods from shops near you, delivered to your door the same day.",
+  "@welcomeBody": {},
+  "welcomeRatingChip": "{rating} · {count} shoppers",
+  "@welcomeRatingChip": {
+    "placeholders": {
+      "rating": {
+        "type": "String"
+      },
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "sameDayDelivery": "Same-day delivery",
+  "@sameDayDelivery": {},
+  "acrossPhnomPenh": "Across Phnom Penh",
+  "@acrossPhnomPenh": {},
+  "getStarted": "Get started",
+  "@getStarted": {},
+  "haveAccount": "I already have an account",
+  "@haveAccount": {},
+  "loginTitleLine1": "Welcome back to",
+  "@loginTitleLine1": {},
+  "loginTitleLine2": "tinh.",
+  "@loginTitleLine2": {},
+  "loginSubtitle": "Log in to see your cart, orders and saved items.",
+  "@loginSubtitle": {},
+  "phoneOrEmail": "Phone or email",
+  "@phoneOrEmail": {},
+  "phoneOrEmailHint": "012 345 678",
+  "@phoneOrEmailHint": {
+    "description": "Example phone number"
+  },
+  "password": "Password",
+  "@password": {},
+  "showPassword": "Show password",
+  "@showPassword": {},
+  "hidePassword": "Hide password",
+  "@hidePassword": {},
+  "forgotPassword": "Forgot password?",
+  "@forgotPassword": {},
+  "logIn": "Log in",
+  "@logIn": {},
+  "orContinueWith": "or continue with",
+  "@orContinueWith": {},
+  "continueWithGoogle": "Google",
+  "@continueWithGoogle": {},
+  "continueWithTelegram": "Telegram",
+  "@continueWithTelegram": {},
+  "newToTinh": "New to tinh?",
+  "@newToTinh": {},
+  "createAccount": "Create an account",
+  "@createAccount": {},
+  "errorWrongPassword": "Incorrect password. Please try again or reset it.",
+  "@errorWrongPassword": {},
+  "errorAccountNotFound": "No account was found with this phone number or email.",
+  "@errorAccountNotFound": {},
+  "signUpTitle": "Create your account",
+  "@signUpTitle": {},
+  "fullName": "Full name",
+  "@fullName": {},
+  "confirmPassword": "Confirm password",
+  "@confirmPassword": {},
+  "signUp": "Sign up",
+  "@signUp": {},
+  "alreadyHaveAccount": "Already have an account?",
+  "@alreadyHaveAccount": {},
+  "agreeToTerms": "By continuing, you agree to our Terms of Service and Privacy Policy.",
+  "@agreeToTerms": {},
+  "verifyPhoneTitle": "Verify your phone number",
+  "@verifyPhoneTitle": {},
+  "otpSent": "We have sent a verification code to {phone}.",
+  "@otpSent": {
+    "placeholders": {
+      "phone": {
+        "type": "String"
+      }
+    }
+  },
+  "verify": "Verify",
+  "@verify": {},
+  "resendCode": "Resend code",
+  "@resendCode": {},
+  "resendCodeIn": "Resend code in {seconds}s",
+  "@resendCodeIn": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "resetPasswordTitle": "Reset password",
+  "@resetPasswordTitle": {},
+  "resetPasswordMessage": "Enter your phone number or email and we will send you a code to reset your password.",
+  "@resetPasswordMessage": {},
+  "sendCode": "Send code",
+  "@sendCode": {},
+  "newPassword": "New password",
+  "@newPassword": {},
+  "passwordUpdated": "Your password has been updated.",
+  "@passwordUpdated": {},
+  "deliveryTo": "Delivery to",
+  "@deliveryTo": {},
+  "changeLocation": "Change delivery location",
+  "@changeLocation": {},
+  "homeHeadlineLine1": "Everything you need,",
+  "@homeHeadlineLine1": {},
+  "homeHeadlineLine2": "delivered today.",
+  "@homeHeadlineLine2": {},
+  "searchHint": "Search products and stores…",
+  "@searchHint": {},
+  "scanBarcode": "Scan barcode",
+  "@scanBarcode": {},
+  "cart": "Cart",
+  "@cart": {},
+  "cartWithCount": "Cart, {count} items",
+  "@cartWithCount": {
+    "description": "Screen-reader label for the cart button",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "categoryPhones": "Phones",
+  "@categoryPhones": {},
+  "categoryAudio": "Audio",
+  "@categoryAudio": {},
+  "categoryFashion": "Fashion",
+  "@categoryFashion": {},
+  "categoryHome": "Home",
+  "@categoryHome": {},
+  "categoryBeauty": "Beauty",
+  "@categoryBeauty": {},
+  "categoryMore": "More",
+  "@categoryMore": {},
+  "popularNearYou": "Popular near you",
+  "@popularNearYou": {},
+  "notifications": "Notifications",
+  "@notifications": {},
+  "searchInCategory": "Search in {category}…",
+  "@searchInCategory": {
+    "placeholders": {
+      "category": {
+        "type": "String"
+      }
+    }
+  },
+  "filters": "Filters",
+  "@filters": {},
+  "promoTitle": "This week's picks",
+  "@promoTitle": {},
+  "promoSubtitle": "Up to {percent}% off selected items",
+  "@promoSubtitle": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "shopNow": "Shop now",
+  "@shopNow": {},
+  "bestSellers": "Best sellers",
+  "@bestSellers": {},
+  "newArrivals": "New arrivals",
+  "@newArrivals": {},
+  "sortBy": "Sort by",
+  "@sortBy": {},
+  "sortPopular": "Most popular",
+  "@sortPopular": {},
+  "sortPriceLowHigh": "Price: low to high",
+  "@sortPriceLowHigh": {},
+  "sortPriceHighLow": "Price: high to low",
+  "@sortPriceHighLow": {},
+  "sortNewest": "Newest",
+  "@sortNewest": {},
+  "priceRange": "Price range",
+  "@priceRange": {},
+  "clearAll": "Clear all",
+  "@clearAll": {},
+  "showResults": "Show {count} results",
+  "@showResults": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noResultsTitle": "No results found",
+  "@noResultsTitle": {},
+  "noResultsMessage": "Please try a different keyword or adjust your filters.",
+  "@noResultsMessage": {},
+  "tagNew": "NEW",
+  "@tagNew": {},
+  "tagBestseller": "BESTSELLER",
+  "@tagBestseller": {},
+  "tagInStock": "IN STOCK",
+  "@tagInStock": {},
+  "tagOutOfStock": "OUT OF STOCK",
+  "@tagOutOfStock": {},
+  "tagDiscount": "−{percent}%",
+  "@tagDiscount": {
+    "description": "Discount tag on product cards",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "soldCount": "{count} sold",
+  "@soldCount": {
+    "description": "count is pre-formatted, e.g. '1.2k'",
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "ratingSemantics": "Rated {rating} out of 5",
+  "@ratingSemantics": {
+    "description": "Screen-reader label",
+    "placeholders": {
+      "rating": {
+        "type": "String"
+      }
+    }
+  },
+  "reviewsCount": "{count, plural, =1{(1 review)} other{({count} reviews)}}",
+  "@reviewsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "productDetails": "Details",
+  "@productDetails": {},
+  "color": "Color",
+  "@color": {},
+  "quantity": "Quantity",
+  "@quantity": {},
+  "decreaseQuantity": "Decrease quantity",
+  "@decreaseQuantity": {},
+  "increaseQuantity": "Increase quantity",
+  "@increaseQuantity": {},
+  "addToCart": "Add to cart",
+  "@addToCart": {},
+  "addToCartWithPrice": "Add to cart · {price}",
+  "@addToCartWithPrice": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "addItemToCart": "Add {name} to cart",
+  "@addItemToCart": {
+    "description": "Screen-reader label for the + button",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "addedToCart": "Added to your cart.",
+  "@addedToCart": {},
+  "viewCart": "View cart",
+  "@viewCart": {},
+  "saveItem": "Save",
+  "@saveItem": {},
+  "removeFromSaved": "Remove from saved",
+  "@removeFromSaved": {},
+  "freeDeliveryToday": "Free delivery today",
+  "@freeDeliveryToday": {},
+  "orderWithin": "Order within {hours} h · Phnom Penh only",
+  "@orderWithin": {
+    "placeholders": {
+      "hours": {
+        "type": "int"
+      }
+    }
+  },
+  "description": "Description",
+  "@description": {},
+  "specifications": "Specifications",
+  "@specifications": {},
+  "reviews": "Reviews",
+  "@reviews": {},
+  "writeReview": "Write a review",
+  "@writeReview": {},
+  "outOfStockMessage": "This item is currently out of stock.",
+  "@outOfStockMessage": {},
+  "notifyMe": "Notify me when available",
+  "@notifyMe": {},
+  "myCart": "My cart",
+  "@myCart": {},
+  "clearCart": "Clear cart",
+  "@clearCart": {},
+  "clearCartConfirm": "Do you want to remove all items from your cart?",
+  "@clearCartConfirm": {},
+  "removeItemConfirm": "Remove {name} from your cart?",
+  "@removeItemConfirm": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "promoCode": "Promo code",
+  "@promoCode": {},
+  "promoInvalid": "This promo code is invalid or has expired.",
+  "@promoInvalid": {},
+  "subtotal": "Subtotal",
+  "@subtotal": {},
+  "promoDiscount": "Promo ({code})",
+  "@promoDiscount": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "deliveryFee": "Delivery",
+  "@deliveryFee": {},
+  "total": "Total",
+  "@total": {},
+  "checkout": "Checkout",
+  "@checkout": {},
+  "cartEmptyTitle": "Your cart is empty",
+  "@cartEmptyTitle": {},
+  "cartEmptyMessage": "Add items you like and they will appear here.",
+  "@cartEmptyMessage": {},
+  "startShopping": "Start shopping",
+  "@startShopping": {},
+  "checkoutTitle": "Checkout",
+  "@checkoutTitle": {},
+  "deliverTo": "Deliver to",
+  "@deliverTo": {},
+  "addressLabelHome": "Home",
+  "@addressLabelHome": {},
+  "addressLabelWork": "Work",
+  "@addressLabelWork": {},
+  "addressLabelOther": "Other",
+  "@addressLabelOther": {},
+  "deliveryTime": "Delivery time",
+  "@deliveryTime": {},
+  "deliveryNow": "Now",
+  "@deliveryNow": {},
+  "deliveryTonight": "Tonight",
+  "@deliveryTonight": {},
+  "deliveryTomorrow": "Tomorrow",
+  "@deliveryTomorrow": {},
+  "deliveryMinutesRange": "{from}–{to} min",
+  "@deliveryMinutesRange": {
+    "placeholders": {
+      "from": {
+        "type": "int"
+      },
+      "to": {
+        "type": "int"
+      }
+    }
+  },
+  "paymentMethod": "Payment method",
+  "@paymentMethod": {},
+  "paymentKhqr": "KHQR",
+  "@paymentKhqr": {},
+  "paymentKhqrSubtitle": "ABA, ACLEDA, Wing or any bank app",
+  "@paymentKhqrSubtitle": {},
+  "paymentCash": "Cash on delivery",
+  "@paymentCash": {},
+  "paymentCashSubtitle": "Pay the rider in USD or riel",
+  "@paymentCashSubtitle": {},
+  "paymentCard": "Credit or debit card",
+  "@paymentCard": {},
+  "paymentCardSubtitle": "Visa, Mastercard, UnionPay",
+  "@paymentCardSubtitle": {},
+  "itemsAfterPromo": "{count, plural, =1{1 item · after promo} other{{count} items · after promo}}",
+  "@itemsAfterPromo": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noteForRider": "Note for the rider",
+  "@noteForRider": {},
+  "noteForRiderHint": "For example: please call when you arrive",
+  "@noteForRiderHint": {},
+  "placeOrder": "Place order",
+  "@placeOrder": {},
+  "scanToPay": "Scan to pay",
+  "@scanToPay": {},
+  "khqrInstructions": "Open your banking app and scan this KHQR code.",
+  "@khqrInstructions": {},
+  "paymentExpiresIn": "This code expires in {time}",
+  "@paymentExpiresIn": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "paymentSuccess": "Payment successful",
+  "@paymentSuccess": {},
+  "paymentFailed": "Payment was not successful. Please try again.",
+  "@paymentFailed": {},
+  "paymentPending": "Waiting for payment confirmation…",
+  "@paymentPending": {},
+  "orderStatus": "Order status",
+  "@orderStatus": {},
+  "orderPlaced": "Order placed!",
+  "@orderPlaced": {},
+  "orderNumberEta": "Order #{number} · Arriving today, {eta}",
+  "@orderNumberEta": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      },
+      "eta": {
+        "type": "String"
+      }
+    }
+  },
+  "stepConfirmed": "Order confirmed",
+  "@stepConfirmed": {},
+  "stepPacked": "Packed at {store}",
+  "@stepPacked": {
+    "placeholders": {
+      "store": {
+        "type": "String"
+      }
+    }
+  },
+  "stepOnTheWay": "On the way",
+  "@stepOnTheWay": {},
+  "stepDelivered": "Delivered",
+  "@stepDelivered": {},
+  "riderDistance": "Rider is {distance} km away",
+  "@riderDistance": {
+    "placeholders": {
+      "distance": {
+        "type": "String"
+      }
+    }
+  },
+  "estimatedTime": "Estimated {time}",
+  "@estimatedTime": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "paidWith": "Paid with {method}",
+  "@paidWith": {
+    "placeholders": {
+      "method": {
+        "type": "String"
+      }
+    }
+  },
+  "yourRider": "Your rider",
+  "@yourRider": {},
+  "callRider": "Call rider",
+  "@callRider": {},
+  "backToHome": "Back to home",
+  "@backToHome": {},
+  "trackOnMap": "Track on map",
+  "@trackOnMap": {},
+  "cancelOrder": "Cancel order",
+  "@cancelOrder": {},
+  "cancelOrderConfirm": "Are you sure you want to cancel this order?",
+  "@cancelOrderConfirm": {},
+  "orderCancelled": "Your order has been cancelled.",
+  "@orderCancelled": {},
+  "myOrders": "My orders",
+  "@myOrders": {},
+  "ordersActive": "{count} active",
+  "@ordersActive": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reorder": "Order again",
+  "@reorder": {},
+  "rateOrder": "Rate your order",
+  "@rateOrder": {},
+  "ordersEmptyTitle": "No orders yet",
+  "@ordersEmptyTitle": {},
+  "ordersEmptyMessage": "Your orders will appear here after you place one.",
+  "@ordersEmptyMessage": {},
+  "savedTitle": "Saved",
+  "@savedTitle": {},
+  "savedCount": "Saved · {count}",
+  "@savedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "filterAll": "All",
+  "@filterAll": {},
+  "filterPriceDrops": "Price drops",
+  "@filterPriceDrops": {},
+  "filterBackInStock": "Back in stock",
+  "@filterBackInStock": {},
+  "savedEmptyTitle": "Nothing saved yet",
+  "@savedEmptyTitle": {},
+  "savedEmptyMessage": "Tap the heart on any product to keep it here.",
+  "@savedEmptyMessage": {},
+  "browseProducts": "Browse products",
+  "@browseProducts": {},
+  "profileTitle": "Profile",
+  "@profileTitle": {},
+  "editProfile": "Edit profile",
+  "@editProfile": {},
+  "statOrders": "Orders",
+  "@statOrders": {},
+  "statSaved": "Saved",
+  "@statSaved": {},
+  "statPoints": "Points",
+  "@statPoints": {},
+  "addresses": "Addresses",
+  "@addresses": {},
+  "addressesSaved": "{count} saved",
+  "@addressesSaved": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "paymentMethods": "Payment methods",
+  "@paymentMethods": {},
+  "language": "Language",
+  "@language": {},
+  "languageEnglish": "English",
+  "@languageEnglish": {
+    "description": "Always shown in its own language"
+  },
+  "languageKhmer": "ខ្មែរ",
+  "@languageKhmer": {
+    "description": "Always shown in its own language"
+  },
+  "languageChinese": "中文",
+  "@languageChinese": {
+    "description": "Always shown in its own language"
+  },
+  "appearance": "Appearance",
+  "@appearance": {},
+  "themeSystem": "System default",
+  "@themeSystem": {},
+  "themeLight": "Light",
+  "@themeLight": {},
+  "themeDark": "Dark",
+  "@themeDark": {},
+  "helpCenter": "Help center",
+  "@helpCenter": {},
+  "contactUs": "Contact us",
+  "@contactUs": {},
+  "privacyPolicy": "Privacy policy",
+  "@privacyPolicy": {},
+  "termsOfService": "Terms of service",
+  "@termsOfService": {},
+  "appVersion": "Version {version}",
+  "@appVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "logOut": "Log out",
+  "@logOut": {},
+  "logOutConfirm": "Are you sure you want to log out?",
+  "@logOutConfirm": {},
+  "deleteAccount": "Delete account",
+  "@deleteAccount": {},
+  "deleteAccountConfirm": "Deleting your account cannot be undone. All of your data will be permanently removed.",
+  "@deleteAccountConfirm": {},
+  "profileUpdated": "Your profile has been updated.",
+  "@profileUpdated": {},
+  "addAddress": "Add address",
+  "@addAddress": {},
+  "editAddress": "Edit address",
+  "@editAddress": {},
+  "addressLabel": "Label",
+  "@addressLabel": {},
+  "recipientName": "Recipient name",
+  "@recipientName": {},
+  "phoneNumber": "Phone number",
+  "@phoneNumber": {},
+  "houseNumber": "House number",
+  "@houseNumber": {},
+  "street": "Street",
+  "@street": {},
+  "sangkatKhan": "Sangkat / Khan",
+  "@sangkatKhan": {},
+  "cityProvince": "City / Province",
+  "@cityProvince": {},
+  "setAsDefault": "Set as default address",
+  "@setAsDefault": {},
+  "useCurrentLocation": "Use my current location",
+  "@useCurrentLocation": {},
+  "saveAddress": "Save address",
+  "@saveAddress": {},
+  "assistantTitle": "tinh AI",
+  "@assistantTitle": {},
+  "assistantSubtitle": "Answers from our catalog",
+  "@assistantSubtitle": {},
+  "assistantGreeting": "Hello {name}! Please tell me what you need and your budget, and I will find it for you.",
+  "@assistantGreeting": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "assistantInputHint": "Ask tinh AI anything…",
+  "@assistantInputHint": {},
+  "send": "Send",
+  "@send": {},
+  "suggestionCheaper": "Show more affordable options",
+  "@suggestionCheaper": {},
+  "suggestionCompare": "Compare two options",
+  "@suggestionCompare": {},
+  "assistantTyping": "tinh AI is typing…",
+  "@assistantTyping": {},
+  "assistantError": "tinh AI cannot respond at the moment. Please try again.",
+  "@assistantError": {},
+  "assistantDisclaimer": "AI answers may contain mistakes. Please check product details before buying.",
+  "@assistantDisclaimer": {},
+  "newChat": "New chat",
+  "@newChat": {},
+  "markAllRead": "Mark all as read",
+  "@markAllRead": {},
+  "notificationsEmpty": "You have no notifications yet.",
+  "@notificationsEmpty": {},
+  "notificationOrderShipped": "Your order #{number} is on the way.",
+  "@notificationOrderShipped": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationOrderDelivered": "Your order #{number} has been delivered.",
+  "@notificationOrderDelivered": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationPriceDrop": "{name} is now {price}.",
+  "@notificationPriceDrop": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "permissionCameraTitle": "Camera access",
+  "@permissionCameraTitle": {},
+  "permissionCameraMessage": "tinh needs camera access to scan barcodes and KHQR codes.",
+  "@permissionCameraMessage": {},
+  "permissionLocationTitle": "Location access",
+  "@permissionLocationTitle": {},
+  "permissionLocationMessage": "tinh uses your location to set your delivery address and show shops near you.",
+  "@permissionLocationMessage": {},
+  "permissionNotificationTitle": "Order updates",
+  "@permissionNotificationTitle": {},
+  "permissionNotificationMessage": "Allow notifications so we can tell you when your order is on the way.",
+  "@permissionNotificationMessage": {},
+  "allow": "Allow",
+  "@allow": {},
+  "notNow": "Not now",
+  "@notNow": {},
+  "openSettings": "Open settings",
+  "@openSettings": {}
+}
